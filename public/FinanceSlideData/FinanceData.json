@@ -1,0 +1,76 @@
+[
+  {
+    "id": "1",
+    "title": "Pirmal Finance",
+    "image": "/FinanceSlideData/JP Morgan.png"
+  },
+
+  {
+    "id": "2",
+    "title": "Wells Fargo",
+    "image": "/FinanceSlideData/WellsFargo.png"
+  },
+
+  {
+    "id": "3",
+    "title": "Us Bank Corp",
+    "image": "/FinanceSlideData/U.S_Bancorp-Logo.svg"
+  },
+
+  {
+    "id": "4",
+    "title": "Bank of America",
+    "image": "/FinanceSlideData/BankAmerica.png"
+  },
+
+  {
+    "id": "5",
+    "title": "Bank of Newyork",
+    "image": "/FinanceSlideData/BNY.jpg"
+  },
+
+  {
+    "id": "6",
+    "title": "American Express",
+    "image": "/FinanceSlideData/AMX.png"
+  },
+
+  {
+    " id": "7",
+    "title": "Bank of Baroda",
+    "image": "/FinanceSlideData/GoldMan.jpg"
+  },
+
+  {
+    "id": "8",
+    "title": "HSBC",
+    "image": "/FinanceSlideData/HSBC.png"
+  },
+
+  {
+    "id": "9",
+    "title": "City Bank",
+    "image": "/FinanceSlideData/CitibankLogo.jpg"
+  },
+
+   {
+    "id": "10",
+    "title": "Capital One",
+    "image": "/FinanceSlideData/CapitalOneLogo.png"
+  },
+
+  {
+    "id": "11",
+    "title": "TD Bank",
+    "image": "/FinanceSlideData/TD BankLogo.png"
+  },
+
+   {
+    "id": "12",
+    "title": "Morgan Stanley",
+    "image": "/FinanceSlideData/PNC_Logo.png"
+  }
+
+
+
+]

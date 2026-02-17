@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/LeadTreeGroup.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>leadtreewebsite</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <script
+      src="https://www.googletagmanager.com/gtag/js?id=G-SBKT23WVM2"
+      strategy="afterInteractive"
+    />
+
+    <script id="ga-init" strategy="afterInteractive">
+      {
+        `
+
+    if (location.hostname !== "localhost" && location.hostname !== "127.0.0.1") {
+
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag(){dataLayer.push(arguments);}
+
+      gtag('js', new Date());
+
+
+
+      gtag('config', 'G-SBKT23WVM2');
+
+      gtag('config', 'AW-17890109134');
+
+    }
+
+  `;
+      }
+    </script>
+  </body>
+</html>
+
+

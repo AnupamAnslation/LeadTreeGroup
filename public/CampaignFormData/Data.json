@@ -1,0 +1,124 @@
+[
+  {
+    "group": "Campaign Identity",
+    "fields": [
+      {
+        "name": "offerName",
+        "label": "Offer Name",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter offer name"
+      },
+      {
+        "name": "previewLink",
+        "label": "Preview Link",
+        "type": "url",
+        "required": true,
+        "placeholder": "https://example.com/preview"
+      }
+    ]
+  },
+  {
+    "group": "Traffic & Source",
+    "fields": [
+      {
+        "name": "trafficChannel",
+        "label": "Traffic Channel",
+        "type": "select",
+        "required": true,
+        "options": ["Google Ads", "Facebook Ads", "Native", "Organic"]
+      },
+      {
+        "name": "trafficLink",
+        "label": "Traffic Link",
+        "type": "url",
+        "required": true,
+        "placeholder": "https://tracker.com/campaign"
+      }
+    ]
+  },
+  {
+    "group": "Targeting",
+    "fields": [
+      {
+        "name": "geo",
+        "label": "GEO",
+        "type": "select",
+        "required": true,
+        "options": ["India", "USA"]
+      },
+      {
+        "name": "device",
+        "label": "Device",
+        "type": "select",
+        "required": true,
+        "options": [ "Mobile","Tablet", "Desktop"]
+      }
+    ]
+  },
+  
+  {
+    "group": "Financials",
+    "fields": [
+      {
+  "name": "currency",
+  "label": "Currency",
+  "type": "select",
+  "required": true,
+  "options": ["INR", "USD"]
+},
+
+
+      {
+        "name": "payout",
+        "label": "Payout",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter payout"
+      },
+      {
+        "name": "revenue",
+        "label": "Revenue",
+        "type": "text",
+        "required": true,
+        "placeholder": "Enter revenue"
+      }
+    ]
+  },
+  {
+    "group": "Control & Visibility",
+    "fields": [
+      {
+        "name": "status",
+        "label": "Status",
+        "type": "select",
+        "required": true,
+        "options": ["Active", "Paused",  "Deactivated"]
+      },
+      {
+        "name": "visibility",
+        "label": "Visibility",
+        "type": "select",
+        "required": true,
+        "options": ["Public", "Private", "Ask for Permission"]
+      }
+    ]
+  },
+  {
+    "group": "Meta Information",
+    "fields": [
+      {
+        "name": "dateCreated",
+        "label": "Date Created",
+        "type": "date",
+        "required": true
+      },
+      {
+        "name": "dateUpdated",
+        "label": "Date Updated",
+        "type": "date",
+        "required": true
+      }
+    ]
+  }
+]

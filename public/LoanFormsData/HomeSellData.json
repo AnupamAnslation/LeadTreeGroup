@@ -1,0 +1,114 @@
+[
+  {
+    "step": 1,
+
+    "fields": [
+      {
+        "name": "OfferSelection",
+        "label": "Would you like to be matched with a verified local cash buyer who’s ready to make an offer?",
+        "type": "select",
+        "options": ["Yes", "No"],
+        "required": true
+      },
+
+      {
+        "name": "homeType",
+        "label": "What type of home is it?",
+        "type": "select",
+        "options": [
+          "Single Family House",
+          "Condo",
+          "Multi Family",
+          "Mobile/Manufactured Home"
+        ],
+        "required": true
+      },
+
+      {
+        "name": "homeStatus",
+        "label": "What is the condition of the home?",
+        "type": "select",
+        "options": [
+          "Excellent - Move-in ready",
+          "Good - Needs minor updates",
+          "Fair - Could use repairs",
+          "Needs Work - Major repairs needed"
+        ],
+        "required": true
+      },
+
+      {
+        "name": "homeSellingReason",
+        "label": "Why are you selling?",
+        "type": "select",
+        "options": [
+          "Relocation",
+          "Costly repairs",
+          "Pre-foreclosure / Late payments",
+          "Inheritance / Probate",
+          "Downsizing",
+          "Divorce",
+          "Tired landlord"
+        ],
+        "required": true
+      },
+
+      {
+        "name": "homeSellTime",
+        "label": "What is the time frame to sell?",
+        "type": "select",
+        "options": ["ASAP", "2-4 weeks", "4-12 weeks", "12+ weeks"],
+        "required": true
+      },
+
+      {
+        "name": "homeRealStateStatus",
+        "label": "Is the home currently listed with a real estate agent?",
+        "type": "select",
+        "options": ["Yes", "No"],
+        "required": true
+      },
+
+     
+
+      {
+        "name": "firstName",
+        "label": " What's your First Name?",
+        "type": "text",
+        "required": true,
+        "placeholder": ""
+      },
+      {
+        "name": "lastName",
+        "label": "What's your last Name?",
+        "type": "text",
+        "required": true,
+        "placeholder": ""
+      },
+
+      {
+        "name": "phone",
+        "label": "What is your Phone Number?",
+        "type": "phone",
+        "required": true,
+        "placeholder": ""
+      },
+
+      {
+        "name": "zipCode",
+        "label": "Enter Your Zip Code",
+        "type": "zip",
+        "required": true,
+        "placeholder": "_ _ _ _ _ _"
+      },
+
+      {
+        "name": "Email",
+        "label": "What's your email address?",
+        "type": "email",
+        "required": true,
+        "placeholder": "you@gmail.com"
+      }
+    ]
+  }
+]
