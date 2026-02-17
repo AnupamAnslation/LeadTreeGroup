@@ -1,8 +1,4 @@
 import React from "react";
-import LoanType from "../../assets/loantypeimages/LoanTypes.png";
-import FillingForm from "../../assets/loantypeimages/FillForm.png";
-import getConnected from "../../assets/loantypeimages/GetConnected.png";
-import compare from "../../assets/loantypeimages/Compare&Choose.png";
 import arrowImg from "../../assets/loantypeimages/RightArrow.png";
 import { motion } from "framer-motion";
 
